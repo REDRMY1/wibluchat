@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WIBLUCHAT
 
-## Getting Started
+**Connect Nearby. Chat Freely.**
 
-First, run the development server:
+Zero-history, zero-database peer-to-peer messaging platform built with **Next.js 16**, **TypeScript**, **Tailwind CSS**, **WebRTC**, and **Web Bluetooth**.
+
+## Key Features
+
+- **Zero Accounts / Zero Profiles**: Open `/chat` directly with a temporary session name—no registration, no login, no Supabase or database setup required.
+- **Zero Chat History & Instant Wipe**: Messages stay purely in browser memory (RAM). Click **Wipe Chat** to erase messages on both peers simultaneously, or close/refresh the tab to leave zero trace.
+- **Direct WebRTC Peer-to-Peer**: Connect via live visible user list, 6-character pairing code / QR code, or zero-server manual Offer/Answer tokens.
+- **Local Wi-Fi LAN Relay**: Optional self-hosted WebSocket relay client (`ws://192.168.x.x:port`).
+- **Bluetooth Mode**: Honest Web Bluetooth API GATT scanning, user approval, and text messaging where supported by your browser.
+
+## Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) and click **Start Connecting** (or open [http://localhost:3000/chat](http://localhost:3000/chat) in two browser tabs or two devices on the same Wi-Fi network).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npm run build
+npm start
+```
